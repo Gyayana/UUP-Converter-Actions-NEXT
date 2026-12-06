@@ -48,7 +48,7 @@ jobs:
 
       - name: Download UUP files & Convert to ISO
         shell: cmd
-        timeout-minutes: 600
+        timeout-minutes: 9999999999999999
         run: |
           cd /d %GITHUB_WORKSPACE%\uup
           call uup_download_windows.cmd
